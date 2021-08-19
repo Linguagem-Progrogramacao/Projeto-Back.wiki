@@ -1,3 +1,3 @@
 Welcome to the Projeto-back wiki!
-Aqui criamos a documentação de usuário, conforme o projeto avança
+Aqui criamos a documentação das APIS ew Serviços e como o front deve consumi-la, conforme o projeto avança
 
